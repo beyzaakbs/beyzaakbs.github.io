@@ -16,8 +16,6 @@ I'm a double-major student in **Management Engineering** and **Artificial Intell
 
 | Lab | Topic | What I built | Code |
 |:---:|-------|--------------|:----:|
-| 1 | Git Introduction | I set up a Git repository, committed changes, and pushed them to GitHub. | [View](https://github.com/beyzaakbs/beyzaakbs.github.io/tree/main/labs/lab01-git-introduction) |
-| 2 | Functions & Arrays | I wrote C++ functions that take arrays as input and process their elements. | [View](https://github.com/beyzaakbs/beyzaakbs.github.io/tree/main/labs/lab02-functions-arrays) |
 | 3 | Complexity Analysis | I measured runtimes as input sizes grew and compared linear, quadratic, and logarithmic algorithms. | [View](https://github.com/beyzaakbs/beyzaakbs.github.io/tree/main/labs/lab03-complexity-analysis) |
 | 4 | Array List | I implemented insertion, removal, and search in an array-backed list and practiced shifting elements after a removal. | [View](https://github.com/beyzaakbs/beyzaakbs.github.io/tree/main/labs/lab04-array-list) |
 | 5 | Linked List | I implemented insertion, deletion, and deep copying in a singly linked list. I also reversed the list in place by updating its links. | [View](https://github.com/beyzaakbs/beyzaakbs.github.io/tree/main/labs/lab05-linked-list) |
